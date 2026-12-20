@@ -33,6 +33,8 @@ dependencies = [
     "streamlit>=1.63.0",
     "typing-extensions>=4.16.0",
     "langgraph>=1.2.11",
+    "wikipedia>=1.4.0",
+    "arxiv<2.0.0",
 ]
 
 [project.scripts]

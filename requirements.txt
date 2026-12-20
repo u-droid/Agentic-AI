@@ -25,3 +25,5 @@ sse-starlette
 streamlit
 typing-extensions
 langgraph
+wikipedia
+arxiv<2.0.0
