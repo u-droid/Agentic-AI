@@ -27,3 +27,4 @@ typing-extensions
 langgraph
 wikipedia
 arxiv<2.0.0
+langchain-tavily

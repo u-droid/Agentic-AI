@@ -35,6 +35,7 @@ dependencies = [
     "langgraph>=1.2.11",
     "wikipedia>=1.4.0",
     "arxiv<2.0.0",
+    "langchain-tavily>=0.2.18",
 ]
 
 [project.scripts]
